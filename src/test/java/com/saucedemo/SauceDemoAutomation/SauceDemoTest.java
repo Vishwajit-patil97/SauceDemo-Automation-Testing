@@ -69,7 +69,7 @@ public class SauceDemoTest extends BaseTest {
                 cartCount = driver.findElement(By.className("shopping_cart_badge")).getText().trim();
             } else {
                 // final fallback: try reading cart link text or show helpful debug info
-                System.out.println("⚠️ shopping_cart_badge not found after click. Checking cart link...");
+                System.out.println("shopping_cart_badge not found after click. Checking cart link...");
                 // cart icon exists, but badge may be absent when zero
                 int items = 0;
                 try {
@@ -88,11 +88,11 @@ public class SauceDemoTest extends BaseTest {
         // Assert at least one item in cart
         try {
             Assert.assertEquals(cartCount, "1", "Cart count mismatch after adding product. Detected: " + cartCount);
-            System.out.println("✅ Cart count is 1. Test passed.");
+            System.out.println("Cart count is 1. Test passed.");
         } catch (AssertionError ae) {
             // take screenshot for debugging
             String shot = takeScreenshot("ADD_TO_CART_FAIL");
-            System.err.println("❌ Assertion failed: " + ae.getMessage());
+            System.err.println("Assertion failed: " + ae.getMessage());
             System.err.println("Screenshot saved to: " + shot);
             throw ae;
         }
