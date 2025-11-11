@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [SauceDemoSuite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="SauceDemoAutomationTests(failed)">
+<suite name="Failed suite [Failed suite [SauceDemoSuite]]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="SauceDemoAutomationTests(failed)(failed)">
     <classes>
-      <class name="com.saucedemo.tests.SauceDemoTest">
+      <class name="com.saucedemo.SauceDemoAutomation.SauceDemoTest">
         <methods>
-          <include name="verifyPurchaseFlow"/>
-          <include name="tearDownTest"/>
-          <include name="setUp"/>
+          <include name="testLoginAndAddToCart"/>
         </methods>
-      </class> <!-- com.saucedemo.tests.SauceDemoTest -->
+      </class> <!-- com.saucedemo.SauceDemoAutomation.SauceDemoTest -->
     </classes>
-  </test> <!-- SauceDemoAutomationTests(failed) -->
-</suite> <!-- Failed suite [SauceDemoSuite] -->
+  </test> <!-- SauceDemoAutomationTests(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [SauceDemoSuite]] -->

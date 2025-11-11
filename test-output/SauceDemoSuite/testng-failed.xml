@@ -3,13 +3,11 @@
 <suite name="Failed suite [SauceDemoSuite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="SauceDemoAutomationTests(failed)">
     <classes>
-      <class name="com.saucedemo.tests.SauceDemoTest">
+      <class name="com.saucedemo.SauceDemoAutomation.SauceDemoTest">
         <methods>
-          <include name="verifyPurchaseFlow"/>
-          <include name="tearDownTest"/>
-          <include name="setUp"/>
+          <include name="testLoginAndAddToCart"/>
         </methods>
-      </class> <!-- com.saucedemo.tests.SauceDemoTest -->
+      </class> <!-- com.saucedemo.SauceDemoAutomation.SauceDemoTest -->
     </classes>
   </test> <!-- SauceDemoAutomationTests(failed) -->
 </suite> <!-- Failed suite [SauceDemoSuite] -->

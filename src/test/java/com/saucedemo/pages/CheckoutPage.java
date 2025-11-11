@@ -9,34 +9,33 @@ import java.time.Duration;
 public class CheckoutPage {
     private WebDriver driver;
     private WebDriverWait wait;
-
     private By firstName = By.id("first-name");
     private By lastName = By.id("last-name");
     private By postalCode = By.id("postal-code");
     private By continueButton = By.id("continue");
     private By finishButton = By.id("finish");
-    private By completeText = By.className("complete-header");
+    private By successMessage = By.className("complete-header");
 
     public CheckoutPage(WebDriver driver) {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
-    public void fillCheckoutInfo(String fn, String ln, String zip) {
+    public void fillDetails(String fn, String ln, String zip) {
         wait.until(ExpectedConditions.visibilityOfElementLocated(firstName)).sendKeys(fn);
         driver.findElement(lastName).sendKeys(ln);
         driver.findElement(postalCode).sendKeys(zip);
     }
 
-    public void clickContinue() {
+    public void continueCheckout() {
         driver.findElement(continueButton).click();
     }
 
-    public void clickFinish() {
+    public void finishCheckout() {
         driver.findElement(finishButton).click();
     }
 
-    public String getCompleteText() {
-        return wait.until(ExpectedConditions.visibilityOfElementLocated(completeText)).getText();
+    public String getSuccessMessage() {
+        return wait.until(ExpectedConditions.visibilityOfElementLocated(successMessage)).getText();
     }
 }

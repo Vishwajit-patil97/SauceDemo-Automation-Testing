@@ -1,0 +1,7 @@
+com\saucedemo\pages\CheckoutPage.class
+com\saucedemo\pages\LoginPage.class
+com\saucedemo\utils\TestUtil.class
+com\saucedemo\SauceDemoAutomation\SauceDemoTest.class
+com\saucedemo\pages\ProductsPage.class
+com\saucedemo\pages\CartPage.class
+com\saucedemo\base\BaseTest.class

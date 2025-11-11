@@ -2,7 +2,7 @@
 <suite name="SauceDemoSuite">
   <test name="SauceDemoAutomationTests">
     <classes>
-      <class name="com.saucedemo.tests.SauceDemoTest"/>
+      <class name="com.saucedemo.SauceDemoAutomation.SauceDemoTest"/>
     </classes>
   </test>
 </suite>

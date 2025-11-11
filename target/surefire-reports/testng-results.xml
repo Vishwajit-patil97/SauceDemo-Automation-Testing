@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-11T01:17:53 IST" name="SauceDemoSuite" finished-at="2025-11-11T01:18:09 IST" duration-ms="16462">
+    <groups>
+    </groups>
+    <test started-at="2025-11-11T01:17:53 IST" name="SauceDemoAutomationTests" finished-at="2025-11-11T01:18:09 IST" duration-ms="16462">
+      <class name="com.saucedemo.SauceDemoAutomation.SauceDemoTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.saucedemo.SauceDemoAutomation.SauceDemoTest@62150f9e]" started-at="2025-11-11T01:17:53 IST" name="launchBrowser" finished-at="2025-11-11T01:17:55 IST" duration-ms="2249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="testLoginAndAddToCart()[pri:0, instance:com.saucedemo.SauceDemoAutomation.SauceDemoTest@62150f9e]" started-at="2025-11-11T01:17:55 IST" name="testLoginAndAddToCart" finished-at="2025-11-11T01:18:08 IST" duration-ms="12792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginAndAddToCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.saucedemo.SauceDemoAutomation.SauceDemoTest@62150f9e]" started-at="2025-11-11T01:18:08 IST" name="closeBrowser" finished-at="2025-11-11T01:18:09 IST" duration-ms="1380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.saucedemo.SauceDemoAutomation.SauceDemoTest -->
+    </test> <!-- SauceDemoAutomationTests -->
+  </suite> <!-- SauceDemoSuite -->
+</testng-results>

@@ -9,7 +9,6 @@ import java.time.Duration;
 public class CartPage {
     private WebDriver driver;
     private WebDriverWait wait;
-
     private By cartItem = By.className("cart_item");
     private By checkoutButton = By.id("checkout");
 

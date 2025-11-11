@@ -20,12 +20,24 @@ public class LoginPage {
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
-    public void login(String username, String password) {
+    public void enterUsername(String username) {
         wait.until(ExpectedConditions.elementToBeClickable(usernameField)).clear();
         driver.findElement(usernameField).sendKeys(username);
+    }
+
+    public void enterPassword(String password) {
         driver.findElement(passwordField).clear();
         driver.findElement(passwordField).sendKeys(password);
+    }
+
+    public void clickLogin() {
         driver.findElement(loginButton).click();
+    }
+
+    public void login(String user, String pass) {
+        enterUsername(user);
+        enterPassword(pass);
+        clickLogin();
     }
 
     public String getErrorMessage() {

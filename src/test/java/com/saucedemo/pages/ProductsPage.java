@@ -24,7 +24,7 @@ public class ProductsPage {
         return wait.until(ExpectedConditions.visibilityOfElementLocated(pageTitle)).getText();
     }
 
-    public void addProductToCart() {
+    public void addBackpackToCart() {
         wait.until(ExpectedConditions.elementToBeClickable(addBackpackButton)).click();
     }
 
